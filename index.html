@@ -1,0 +1,1212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Munchies Café — Where every sip tells a story. Premium coffee, fresh pastries, and cozy vibes in the heart of Brewtown." />
+  <meta name="theme-color" content="#2C1810" />
+  <title>Munchies Café — Where Every Sip Tells a Story</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;0,900;1,400;1,700&family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Font Awesome -->
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+    crossorigin="anonymous"
+    referrerpolicy="no-referrer"
+  />
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/animations.css" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       LOADING SCREEN
+  ════════════════════════════════════════════════════════════ -->
+  <div id="loading-screen" role="status" aria-label="Loading Munchies Café">
+    <p class="loading-logo shimmer-text">Munchies Café</p>
+    <p class="loading-tagline">Crafting your experience…</p>
+    <div class="spinner" aria-hidden="true"></div>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       NAVBAR
+  ════════════════════════════════════════════════════════════ -->
+  <nav id="navbar" aria-label="Main navigation">
+    <div class="container nav-inner">
+      <!-- Logo -->
+      <a href="#hero" class="nav-logo" aria-label="Munchies Café home">
+        Munchies <span>Café</span>
+      </a>
+
+      <!-- Desktop links -->
+      <ul class="nav-links" role="list">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#gallery">Gallery</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Mobile hamburger -->
+      <button
+        id="hamburger"
+        class="hamburger"
+        aria-label="Toggle mobile menu"
+        aria-expanded="false"
+        aria-controls="mobile-menu"
+      >
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu Overlay -->
+  <nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation">
+    <a href="#hero">Home</a>
+    <a href="#about">About</a>
+    <a href="#menu">Menu</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#testimonials">Testimonials</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       HERO SECTION
+  ════════════════════════════════════════════════════════════ -->
+  <section id="hero" aria-label="Hero">
+    <!-- Floating decorative icons -->
+    <div class="hero-floats" aria-hidden="true">
+      <i class="fa-solid fa-mug-hot float-icon"></i>
+      <i class="fa-solid fa-coffee float-icon"></i>
+      <i class="fa-solid fa-leaf float-icon"></i>
+      <i class="fa-solid fa-mug-hot float-icon"></i>
+      <i class="fa-solid fa-star float-icon"></i>
+      <i class="fa-solid fa-cookie float-icon"></i>
+    </div>
+
+    <!-- Main content -->
+    <div class="hero-content animate-fadeInUp">
+      <div class="hero-badge" aria-label="Est. 2009 Award-winning café">
+        <i class="fa-solid fa-award"></i>
+        Est. 2009 &nbsp;·&nbsp; Award-winning Café
+      </div>
+
+      <h1 class="hero-title">
+        Where Every <em>Sip</em><br />Tells a Story
+      </h1>
+
+      <p class="hero-sub">
+        Artisan coffee, freshly baked pastries, and warm smiles — all crafted
+        with love in the heart of Brewtown.
+      </p>
+
+      <div class="hero-cta">
+        <a href="#menu" class="btn btn-primary btn-pulse">
+          <i class="fa-solid fa-utensils"></i>
+          Explore Our Menu
+        </a>
+        <a href="#about" class="btn btn-outline">
+          <i class="fa-solid fa-play-circle"></i>
+          Our Story
+        </a>
+      </div>
+    </div>
+
+    <!-- Scroll indicator -->
+    <a href="#about" class="scroll-indicator" aria-label="Scroll to About section">
+      <span>Scroll</span>
+      <i class="fa-solid fa-chevron-down scroll-arrow" aria-hidden="true"></i>
+    </a>
+  </section>
+
+  <!-- Wave divider -->
+  <div class="wave-divider" aria-hidden="true">
+    <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,30 C360,60 1080,0 1440,30 L1440,60 L0,60 Z" fill="#FFF8F0"/>
+    </svg>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       ABOUT SECTION
+  ════════════════════════════════════════════════════════════ -->
+  <section id="about" aria-labelledby="about-title">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Image column -->
+        <div class="about-image-wrap reveal-left">
+          <img
+            src="https://images.unsplash.com/photo-1554118811-1e0d58224f24?w=800&q=80"
+            alt="Interior of Munchies Café showing rustic wooden tables and warm lighting"
+            width="800"
+            height="520"
+            loading="lazy"
+          />
+          <!-- Floating badge -->
+          <div class="about-badge" aria-hidden="true">
+            <span class="badge-number">15+</span>
+            <span class="badge-label">Years of craft</span>
+          </div>
+        </div>
+
+        <!-- Text column -->
+        <div class="about-text reveal-right">
+          <span class="section-label">
+            <i class="fa-solid fa-seedling"></i> Our Story
+          </span>
+
+          <h2 id="about-title" class="section-title">
+            More Than Coffee —<br />
+            <span class="gradient-text">It's a Feeling</span>
+          </h2>
+
+          <p class="about-description">
+            Munchies Café was born in 2009 from a simple dream: to create a space
+            where neighbours become friends over a perfect cup of coffee. Nestled
+            on a tree-lined street in Brewtown, our café blends old-world warmth
+            with modern artisan craft.
+          </p>
+          <p class="about-description">
+            Every bean is ethically sourced and roasted in-house. Every pastry is
+            baked fresh before dawn. We believe great food and great coffee should
+            be enjoyed slowly — savoured, not rushed.
+          </p>
+
+          <ul class="about-features" aria-label="Key features">
+            <li class="feature-item">
+              <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+              Single-origin, ethically sourced beans
+            </li>
+            <li class="feature-item">
+              <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+              Freshly baked in-house every morning
+            </li>
+            <li class="feature-item">
+              <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+              Friendly, expertly trained baristas
+            </li>
+            <li class="feature-item">
+              <i class="fa-solid fa-check-circle" aria-hidden="true"></i>
+              Free Wi-Fi &amp; welcoming atmosphere
+            </li>
+          </ul>
+
+          <a href="#menu" class="btn btn-dark">
+            <i class="fa-solid fa-arrow-right"></i>
+            Discover Our Menu
+          </a>
+        </div>
+      </div>
+
+      <!-- Stats bar -->
+      <div class="stats-grid reveal stagger-2" role="list" aria-label="Café statistics">
+        <div class="stat-item" role="listitem">
+          <span
+            class="stat-number"
+            data-target="15"
+            data-suffix="+"
+            aria-label="15 plus years of experience"
+          >0+</span>
+          <span class="stat-label">Years of Experience</span>
+        </div>
+        <div class="stat-item" role="listitem">
+          <span
+            class="stat-number"
+            data-target="50000"
+            data-suffix="+"
+            aria-label="50,000 plus cups served"
+          >0+</span>
+          <span class="stat-label">Cups Served</span>
+        </div>
+        <div class="stat-item" role="listitem">
+          <span
+            class="stat-number"
+            data-target="200"
+            data-suffix="+"
+            aria-label="200 plus menu items"
+          >0+</span>
+          <span class="stat-label">Menu Items</span>
+        </div>
+        <div class="stat-item" role="listitem">
+          <span
+            class="stat-number"
+            data-target="4.9"
+            data-decimal="true"
+            aria-label="4.9 star rating"
+          >0</span>
+          <span class="stat-label">Average Rating</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Wave divider -->
+  <div class="wave-divider" aria-hidden="true">
+    <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,30 C360,0 1080,60 1440,30 L1440,60 L0,60 Z" fill="#2C1810"/>
+    </svg>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       MENU SECTION
+  ════════════════════════════════════════════════════════════ -->
+  <section id="menu" aria-labelledby="menu-title">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">
+          <i class="fa-solid fa-book-open"></i> Our Menu
+        </span>
+        <h2 id="menu-title" class="section-title" style="color: var(--cream-light);">
+          Crafted with <span class="gradient-text">Passion</span>
+        </h2>
+        <p class="section-subtitle">
+          From our signature espresso blends to house-made pastries,
+          every item is prepared with the finest ingredients.
+        </p>
+      </div>
+
+      <!-- Category Tabs -->
+      <div class="menu-tabs" role="tablist" aria-label="Menu categories">
+        <button class="tab-btn active" data-category="coffee" role="tab" aria-selected="true">
+          <i class="fa-solid fa-mug-hot" aria-hidden="true"></i> Coffee
+        </button>
+        <button class="tab-btn" data-category="pastries" role="tab" aria-selected="false">
+          <i class="fa-solid fa-cookie-bite" aria-hidden="true"></i> Pastries
+        </button>
+        <button class="tab-btn" data-category="sandwiches" role="tab" aria-selected="false">
+          <i class="fa-solid fa-burger" aria-hidden="true"></i> Sandwiches
+        </button>
+        <button class="tab-btn" data-category="smoothies" role="tab" aria-selected="false">
+          <i class="fa-solid fa-blender" aria-hidden="true"></i> Smoothies
+        </button>
+      </div>
+
+      <!-- Menu Cards Grid -->
+      <div class="menu-grid" role="tabpanel" aria-label="Menu items">
+
+        <!-- ── COFFEE ─────────────────────────────────────── -->
+        <article class="menu-card" data-category="coffee" aria-label="Espresso">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1510707577719-ae7c14805e3a?w=400&q=80"
+              alt="A rich single-shot espresso"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Coffee</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Espresso</h3>
+            <p class="card-desc">Bold, rich single-origin shot with a velvety crema.</p>
+            <div class="card-footer">
+              <span class="card-price">$3.50</span>
+              <button class="card-add" aria-label="Add Espresso to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="coffee" aria-label="Cappuccino">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&q=80"
+              alt="A creamy cappuccino with latte art"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Coffee</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Cappuccino</h3>
+            <p class="card-desc">Equal parts espresso, steamed milk, and silky foam.</p>
+            <div class="card-footer">
+              <span class="card-price">$4.50</span>
+              <button class="card-add" aria-label="Add Cappuccino to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="coffee" aria-label="Latte">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?w=400&q=80"
+              alt="A smooth latte with rosetta latte art"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Coffee</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Latte</h3>
+            <p class="card-desc">Smooth espresso with velvety steamed milk and delicate art.</p>
+            <div class="card-footer">
+              <span class="card-price">$5.00</span>
+              <button class="card-add" aria-label="Add Latte to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="coffee" aria-label="Mocha">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1578314675249-a6910f80cc4e?w=400&q=80"
+              alt="A rich chocolate mocha"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Coffee</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Mocha</h3>
+            <p class="card-desc">Espresso, dark chocolate, and steamed milk. Pure indulgence.</p>
+            <div class="card-footer">
+              <span class="card-price">$5.50</span>
+              <button class="card-add" aria-label="Add Mocha to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="coffee" aria-label="Cold Brew">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?w=400&q=80"
+              alt="A tall glass of cold brew coffee"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Coffee</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Cold Brew</h3>
+            <p class="card-desc">Slow-steeped 18 hours for a smooth, low-acid concentrate.</p>
+            <div class="card-footer">
+              <span class="card-price">$4.00</span>
+              <button class="card-add" aria-label="Add Cold Brew to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="coffee" aria-label="Americano">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1551030173-122aabc4489c?w=400&q=80"
+              alt="A classic black Americano coffee"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Coffee</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Americano</h3>
+            <p class="card-desc">Espresso diluted with hot water for a bold, clean cup.</p>
+            <div class="card-footer">
+              <span class="card-price">$3.50</span>
+              <button class="card-add" aria-label="Add Americano to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── PASTRIES ────────────────────────────────────── -->
+        <article class="menu-card" data-category="pastries" aria-label="Croissant">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?w=400&q=80"
+              alt="A golden, flaky butter croissant"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Pastries</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Croissant</h3>
+            <p class="card-desc">Classic French butter croissant, baked golden and flaky.</p>
+            <div class="card-footer">
+              <span class="card-price">$3.00</span>
+              <button class="card-add" aria-label="Add Croissant to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="pastries" aria-label="Blueberry Muffin">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1558303959-3eaeb1e66c27?w=400&q=80"
+              alt="A domed blueberry muffin with sugar crust"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Pastries</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Blueberry Muffin</h3>
+            <p class="card-desc">Bursting with fresh blueberries and a crunchy sugar top.</p>
+            <div class="card-footer">
+              <span class="card-price">$3.50</span>
+              <button class="card-add" aria-label="Add Blueberry Muffin to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="pastries" aria-label="Chocolate Cake">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1578985545062-69928b1d9587?w=400&q=80"
+              alt="A slice of rich chocolate layer cake"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Pastries</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Chocolate Cake</h3>
+            <p class="card-desc">Decadent layers of dark chocolate sponge and ganache.</p>
+            <div class="card-footer">
+              <span class="card-price">$6.00</span>
+              <button class="card-add" aria-label="Add Chocolate Cake to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="pastries" aria-label="Cinnamon Roll">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1509365465985-25d11c17e812?w=400&q=80"
+              alt="A warm cinnamon roll drizzled with cream cheese icing"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Pastries</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Cinnamon Roll</h3>
+            <p class="card-desc">Soft, pillowy dough swirled with cinnamon and cream cheese glaze.</p>
+            <div class="card-footer">
+              <span class="card-price">$4.00</span>
+              <button class="card-add" aria-label="Add Cinnamon Roll to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── SANDWICHES ──────────────────────────────────── -->
+        <article class="menu-card" data-category="sandwiches" aria-label="Club Sandwich">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1528735602780-2552fd46c7af?w=400&q=80"
+              alt="A triple-decker club sandwich"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Sandwiches</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Club Sandwich</h3>
+            <p class="card-desc">Triple-layered with turkey, bacon, lettuce, and tomato on toasted sourdough.</p>
+            <div class="card-footer">
+              <span class="card-price">$8.50</span>
+              <button class="card-add" aria-label="Add Club Sandwich to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="sandwiches" aria-label="Grilled Cheese">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1528736235302-52922df5c122?w=400&q=80"
+              alt="A golden grilled cheese sandwich with melted cheese"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Sandwiches</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Grilled Cheese</h3>
+            <p class="card-desc">Three-cheese blend melted between house-buttered artisan bread.</p>
+            <div class="card-footer">
+              <span class="card-price">$7.00</span>
+              <button class="card-add" aria-label="Add Grilled Cheese to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="sandwiches" aria-label="BLT">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1553909489-cd47e0907980?w=400&q=80"
+              alt="A fresh BLT sandwich with crispy bacon"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Sandwiches</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">BLT</h3>
+            <p class="card-desc">Crispy smoked bacon, heirloom tomatoes, butter lettuce, and aioli.</p>
+            <div class="card-footer">
+              <span class="card-price">$7.50</span>
+              <button class="card-add" aria-label="Add BLT to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="sandwiches" aria-label="Veggie Wrap">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd?w=400&q=80"
+              alt="A colourful veggie wrap filled with fresh vegetables"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Sandwiches</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Veggie Wrap</h3>
+            <p class="card-desc">Roasted peppers, avocado, hummus, and greens in a spinach tortilla.</p>
+            <div class="card-footer">
+              <span class="card-price">$7.00</span>
+              <button class="card-add" aria-label="Add Veggie Wrap to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <!-- ── SMOOTHIES ───────────────────────────────────── -->
+        <article class="menu-card" data-category="smoothies" aria-label="Berry Blast">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1553530979-7ee53a5b4b7f?w=400&q=80"
+              alt="A vibrant purple berry smoothie"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Smoothies</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Berry Blast</h3>
+            <p class="card-desc">Mixed berries, banana, Greek yogurt, and a drizzle of honey.</p>
+            <div class="card-footer">
+              <span class="card-price">$6.00</span>
+              <button class="card-add" aria-label="Add Berry Blast to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="smoothies" aria-label="Mango Tango">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1623065422902-30a2d299bbe4?w=400&q=80"
+              alt="A bright orange mango smoothie"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Smoothies</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Mango Tango</h3>
+            <p class="card-desc">Fresh mango, passionfruit, coconut milk, and a pinch of turmeric.</p>
+            <div class="card-footer">
+              <span class="card-price">$6.50</span>
+              <button class="card-add" aria-label="Add Mango Tango to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="smoothies" aria-label="Green Detox">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1610970881699-44a5587cabec?w=400&q=80"
+              alt="A vibrant green detox smoothie"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Smoothies</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Green Detox</h3>
+            <p class="card-desc">Spinach, kale, green apple, cucumber, ginger, and lemon.</p>
+            <div class="card-footer">
+              <span class="card-price">$7.00</span>
+              <button class="card-add" aria-label="Add Green Detox to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="menu-card" data-category="smoothies" aria-label="Tropical Paradise">
+          <div class="card-image">
+            <img
+              src="https://images.unsplash.com/photo-1622597467836-f3285f2131b8?w=400&q=80"
+              alt="A tropical smoothie with pineapple and coconut"
+              width="400" height="200"
+              loading="lazy"
+            />
+            <span class="card-category-tag">Smoothies</span>
+          </div>
+          <div class="card-body">
+            <h3 class="card-name">Tropical Paradise</h3>
+            <p class="card-desc">Pineapple, mango, coconut cream, and lime zest over crushed ice.</p>
+            <div class="card-footer">
+              <span class="card-price">$6.50</span>
+              <button class="card-add" aria-label="Add Tropical Paradise to order">
+                <i class="fa-solid fa-plus" aria-hidden="true"></i>
+              </button>
+            </div>
+          </div>
+        </article>
+
+      </div><!-- /menu-grid -->
+    </div><!-- /container -->
+  </section>
+
+  <!-- Wave divider -->
+  <div class="wave-divider" aria-hidden="true">
+    <svg viewBox="0 0 1440 60" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+      <path d="M0,0 C360,60 1080,0 1440,40 L1440,0 Z" fill="#2C1810"/>
+    </svg>
+  </div>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       GALLERY SECTION
+  ════════════════════════════════════════════════════════════ -->
+  <section id="gallery" aria-labelledby="gallery-title">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">
+          <i class="fa-solid fa-camera-retro"></i> Gallery
+        </span>
+        <h2 id="gallery-title" class="section-title">
+          A Glimpse of <span class="gradient-text">Munchies</span>
+        </h2>
+        <p class="section-subtitle">
+          Step inside and see what makes Munchies Café a place people return to
+          again and again.
+        </p>
+      </div>
+
+      <div class="gallery-grid" role="list" aria-label="Café gallery images">
+
+        <figure class="gallery-item reveal-scale stagger-1" role="listitem">
+          <img
+            src="https://images.unsplash.com/photo-1445116572660-236099ec97a0?w=600&q=80"
+            alt="Cosy café interior with warm Edison-bulb lighting"
+            width="600" height="280"
+            loading="lazy"
+          />
+          <div class="gallery-overlay" aria-hidden="true">
+            <span class="gallery-overlay-text">
+              <i class="fa-solid fa-expand"></i> Cosy Interiors
+            </span>
+          </div>
+        </figure>
+
+        <figure class="gallery-item reveal-scale stagger-2" role="listitem">
+          <img
+            src="https://images.unsplash.com/photo-1501339847302-ac426a4a7cbb?w=600&q=80"
+            alt="Barista preparing a latte with beautiful latte art"
+            width="600" height="280"
+            loading="lazy"
+          />
+          <div class="gallery-overlay" aria-hidden="true">
+            <span class="gallery-overlay-text">
+              <i class="fa-solid fa-expand"></i> Craft Coffee
+            </span>
+          </div>
+        </figure>
+
+        <figure class="gallery-item reveal-scale stagger-3" role="listitem">
+          <img
+            src="https://images.unsplash.com/photo-1493857671505-72967e2e2760?w=600&q=80"
+            alt="Freshly baked pastries arranged on a wooden board"
+            width="600" height="280"
+            loading="lazy"
+          />
+          <div class="gallery-overlay" aria-hidden="true">
+            <span class="gallery-overlay-text">
+              <i class="fa-solid fa-expand"></i> Fresh Pastries
+            </span>
+          </div>
+        </figure>
+
+        <figure class="gallery-item reveal-scale stagger-4" role="listitem">
+          <img
+            src="https://images.unsplash.com/photo-1559925393-8be0ec4767c8?w=600&q=80"
+            alt="Close-up of a beautifully presented coffee drink"
+            width="600" height="280"
+            loading="lazy"
+          />
+          <div class="gallery-overlay" aria-hidden="true">
+            <span class="gallery-overlay-text">
+              <i class="fa-solid fa-expand"></i> Latte Art
+            </span>
+          </div>
+        </figure>
+
+        <figure class="gallery-item reveal-scale stagger-5" role="listitem">
+          <img
+            src="https://images.unsplash.com/photo-1453614512568-c4024d13c247?w=600&q=80"
+            alt="Sunlit café window seat with a coffee and book"
+            width="600" height="280"
+            loading="lazy"
+          />
+          <div class="gallery-overlay" aria-hidden="true">
+            <span class="gallery-overlay-text">
+              <i class="fa-solid fa-expand"></i> Morning Light
+            </span>
+          </div>
+        </figure>
+
+        <figure class="gallery-item reveal-scale stagger-6" role="listitem">
+          <img
+            src="https://images.unsplash.com/photo-1442512595331-e89e73853f31?w=600&q=80"
+            alt="Overhead flat-lay of coffee and café treats"
+            width="600" height="280"
+            loading="lazy"
+          />
+          <div class="gallery-overlay" aria-hidden="true">
+            <span class="gallery-overlay-text">
+              <i class="fa-solid fa-expand"></i> The Full Spread
+            </span>
+          </div>
+        </figure>
+
+      </div><!-- /gallery-grid -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       TESTIMONIALS SECTION
+  ════════════════════════════════════════════════════════════ -->
+  <section id="testimonials" aria-labelledby="testimonials-title">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">
+          <i class="fa-solid fa-heart"></i> Testimonials
+        </span>
+        <h2 id="testimonials-title" class="section-title">
+          What Our Guests <span class="gradient-text">Say</span>
+        </h2>
+        <p class="section-subtitle">
+          Don't take our word for it — hear from the wonderful people who make
+          Munchies Café what it is.
+        </p>
+      </div>
+
+      <div class="testimonial-wrapper reveal stagger-2" aria-live="polite" aria-label="Customer testimonials carousel">
+
+        <div class="testimonial-track">
+
+          <!-- Slide 1 -->
+          <div class="testimonial-slide" role="group" aria-label="Testimonial 1 of 4">
+            <div class="quote-icon" aria-hidden="true">"</div>
+            <blockquote>
+              <p class="testimonial-text">
+                "The best coffee I've ever had! The atmosphere is so cosy and inviting.
+                I could spend all day here with a book."
+              </p>
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+              </div>
+              <span class="author-name">Sarah M.</span>
+              <span class="author-role">Regular Customer</span>
+            </div>
+          </div>
+
+          <!-- Slide 2 -->
+          <div class="testimonial-slide" role="group" aria-label="Testimonial 2 of 4">
+            <div class="quote-icon" aria-hidden="true">"</div>
+            <blockquote>
+              <p class="testimonial-text">
+                "Munchies Café is my go-to spot for breakfast. The pastries are
+                absolutely divine — the cinnamon roll alone is worth the trip!"
+              </p>
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+              </div>
+              <span class="author-name">James K.</span>
+              <span class="author-role">Food Blogger</span>
+            </div>
+          </div>
+
+          <!-- Slide 3 -->
+          <div class="testimonial-slide" role="group" aria-label="Testimonial 3 of 4">
+            <div class="quote-icon" aria-hidden="true">"</div>
+            <blockquote>
+              <p class="testimonial-text">
+                "Amazing food, incredibly friendly staff, and the most
+                Instagram-worthy interior. Every visit feels like a little luxury."
+              </p>
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+              </div>
+              <span class="author-name">Emily R.</span>
+              <span class="author-role">Interior Design Enthusiast</span>
+            </div>
+          </div>
+
+          <!-- Slide 4 -->
+          <div class="testimonial-slide" role="group" aria-label="Testimonial 4 of 4">
+            <div class="quote-icon" aria-hidden="true">"</div>
+            <blockquote>
+              <p class="testimonial-text">
+                "Their cold brew literally changed my life. I come here every single
+                morning and the team knows my order by heart. Best café in the city!"
+              </p>
+            </blockquote>
+            <div class="testimonial-author">
+              <div class="stars" aria-label="5 out of 5 stars">
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+                <i class="fa-solid fa-star star-animated" aria-hidden="true"></i>
+              </div>
+              <span class="author-name">Michael D.</span>
+              <span class="author-role">Daily Regular</span>
+            </div>
+          </div>
+
+        </div><!-- /testimonial-track -->
+
+        <!-- Controls -->
+        <div class="testimonial-controls" role="group" aria-label="Carousel controls">
+          <button id="t-prev" class="t-btn" aria-label="Previous testimonial">
+            <i class="fa-solid fa-chevron-left" aria-hidden="true"></i>
+          </button>
+
+          <div class="t-dots" role="tablist" aria-label="Go to testimonial">
+            <button class="t-dot" role="tab" aria-label="Testimonial 1" aria-selected="true"></button>
+            <button class="t-dot" role="tab" aria-label="Testimonial 2" aria-selected="false"></button>
+            <button class="t-dot" role="tab" aria-label="Testimonial 3" aria-selected="false"></button>
+            <button class="t-dot" role="tab" aria-label="Testimonial 4" aria-selected="false"></button>
+          </div>
+
+          <button id="t-next" class="t-btn" aria-label="Next testimonial">
+            <i class="fa-solid fa-chevron-right" aria-hidden="true"></i>
+          </button>
+        </div>
+
+      </div><!-- /testimonial-wrapper -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       CONTACT SECTION
+  ════════════════════════════════════════════════════════════ -->
+  <section id="contact" aria-labelledby="contact-title">
+    <div class="container">
+      <div class="text-center reveal">
+        <span class="section-label">
+          <i class="fa-solid fa-envelope"></i> Get in Touch
+        </span>
+        <h2 id="contact-title" class="section-title">
+          We'd Love to <span class="gradient-text">Hear From You</span>
+        </h2>
+        <p class="section-subtitle">
+          Have a question, a special request, or just want to say hello? Drop us
+          a message and we'll get back to you within 24 hours.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Contact Info -->
+        <div class="contact-info-block reveal-left">
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <i class="fa-solid fa-location-dot"></i>
+            </div>
+            <div>
+              <p class="info-label">Our Location</p>
+              <p class="info-value">123 Coffee Lane, Brewtown, CA 90210</p>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <i class="fa-solid fa-phone"></i>
+            </div>
+            <div>
+              <p class="info-label">Phone</p>
+              <a class="info-value" href="tel:+15551234567">+1 (555) 123-4567</a>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <i class="fa-solid fa-envelope"></i>
+            </div>
+            <div>
+              <p class="info-label">Email</p>
+              <a class="info-value" href="mailto:hello@munchies.cafe">hello@munchies.cafe</a>
+            </div>
+          </div>
+
+          <div class="info-card">
+            <div class="info-icon" aria-hidden="true">
+              <i class="fa-solid fa-clock"></i>
+            </div>
+            <div>
+              <p class="info-label">Opening Hours</p>
+              <ul class="hours-list" aria-label="Opening hours">
+                <li><strong>Mon – Fri:</strong> 7:00 AM – 9:00 PM</li>
+                <li><strong>Sat – Sun:</strong> 8:00 AM – 10:00 PM</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Social media -->
+          <div>
+            <p class="info-label" style="margin-bottom: 0.6rem;">Follow Us</p>
+            <div class="social-row" aria-label="Social media links">
+              <a href="#" class="social-icon" aria-label="Follow us on Instagram">
+                <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+              </a>
+              <a href="#" class="social-icon" aria-label="Follow us on Facebook">
+                <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+              </a>
+              <a href="#" class="social-icon" aria-label="Follow us on X (Twitter)">
+                <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+              </a>
+              <a href="#" class="social-icon" aria-label="Follow us on TikTok">
+                <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+              </a>
+              <a href="#" class="social-icon" aria-label="Watch us on YouTube">
+                <i class="fa-brands fa-youtube" aria-hidden="true"></i>
+              </a>
+            </div>
+          </div>
+
+        </div><!-- /contact-info-block -->
+
+        <!-- Contact Form -->
+        <div class="contact-form-wrap reveal-right">
+          <h3>Send a Message</h3>
+          <p>Fill in the form and our team will get back to you shortly.</p>
+
+          <form id="contact-form" novalidate aria-label="Contact form">
+
+            <div class="form-group">
+              <input
+                type="text"
+                id="contact-name"
+                name="name"
+                required
+                autocomplete="name"
+                aria-required="true"
+              />
+              <label for="contact-name">Your Name</label>
+            </div>
+
+            <div class="form-group">
+              <input
+                type="email"
+                id="contact-email"
+                name="email"
+                required
+                autocomplete="email"
+                aria-required="true"
+              />
+              <label for="contact-email">Email Address</label>
+            </div>
+
+            <div class="form-group">
+              <textarea
+                id="contact-message"
+                name="message"
+                required
+                aria-required="true"
+                aria-multiline="true"
+              ></textarea>
+              <label for="contact-message">Your Message</label>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+              <i class="fa-solid fa-paper-plane" aria-hidden="true"></i>
+              Send Message
+            </button>
+
+            <!-- Success feedback -->
+            <div id="form-success" class="form-success" role="alert" aria-live="polite">
+              <i class="fa-solid fa-circle-check" aria-hidden="true"></i>
+              Thank you! We'll be in touch within 24 hours.
+            </div>
+
+          </form>
+        </div><!-- /contact-form-wrap -->
+
+      </div><!-- /contact-grid -->
+    </div>
+  </section>
+
+  <!-- ═══════════════════════════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════════════════════ -->
+  <footer id="footer" aria-label="Site footer">
+    <div class="container">
+
+      <div class="footer-grid">
+
+        <!-- Brand column -->
+        <div class="footer-brand">
+          <a href="#hero" class="nav-logo" aria-label="Munchies Café home">
+            Munchies <span>Café</span>
+          </a>
+          <p class="footer-desc">
+            Artisan coffee, freshly baked pastries, and warm smiles — all crafted
+            with love since 2009. Visit us in the heart of Brewtown.
+          </p>
+          <div class="footer-social" aria-label="Social media links">
+            <a href="#" aria-label="Instagram">
+              <i class="fa-brands fa-instagram" aria-hidden="true"></i>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <i class="fa-brands fa-facebook-f" aria-hidden="true"></i>
+            </a>
+            <a href="#" aria-label="X / Twitter">
+              <i class="fa-brands fa-x-twitter" aria-hidden="true"></i>
+            </a>
+            <a href="#" aria-label="TikTok">
+              <i class="fa-brands fa-tiktok" aria-hidden="true"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Quick links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul class="footer-links" role="list">
+            <li><a href="#hero"><i class="fa-solid fa-angle-right"></i>Home</a></li>
+            <li><a href="#about"><i class="fa-solid fa-angle-right"></i>About</a></li>
+            <li><a href="#menu"><i class="fa-solid fa-angle-right"></i>Menu</a></li>
+            <li><a href="#gallery"><i class="fa-solid fa-angle-right"></i>Gallery</a></li>
+            <li><a href="#contact"><i class="fa-solid fa-angle-right"></i>Contact</a></li>
+          </ul>
+        </div>
+
+        <!-- Menu highlights -->
+        <div class="footer-col">
+          <h4>Menu Highlights</h4>
+          <ul class="footer-links" role="list">
+            <li><a href="#menu"><i class="fa-solid fa-angle-right"></i>Signature Coffee</a></li>
+            <li><a href="#menu"><i class="fa-solid fa-angle-right"></i>Fresh Pastries</a></li>
+            <li><a href="#menu"><i class="fa-solid fa-angle-right"></i>Artisan Sandwiches</a></li>
+            <li><a href="#menu"><i class="fa-solid fa-angle-right"></i>Smoothies</a></li>
+            <li><a href="#menu"><i class="fa-solid fa-angle-right"></i>Seasonal Specials</a></li>
+          </ul>
+        </div>
+
+        <!-- Newsletter -->
+        <div class="footer-col">
+          <h4>Stay Updated</h4>
+          <p class="footer-desc">
+            Get weekly specials, new menu drops, and exclusive offers delivered
+            to your inbox.
+          </p>
+          <form class="newsletter-form" aria-label="Newsletter signup" onsubmit="event.preventDefault()">
+            <input
+              type="email"
+              placeholder="Your email address"
+              aria-label="Email address for newsletter"
+              required
+            />
+            <button type="submit" aria-label="Subscribe to newsletter">
+              <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </button>
+          </form>
+          <p class="newsletter-note">
+            <i class="fa-solid fa-lock" aria-hidden="true"></i>
+            No spam. Unsubscribe any time.
+          </p>
+        </div>
+
+      </div><!-- /footer-grid -->
+
+      <!-- Footer bottom bar -->
+      <div class="footer-bottom">
+        <p class="footer-copy">
+          &copy; 2024 <a href="#hero">Munchies Café</a>. All rights reserved.
+          Made with <i class="fa-solid fa-heart" aria-label="love" style="color:#D4A017"></i>
+          in Brewtown, CA.
+        </p>
+        <p class="footer-copy">
+          <a href="#">Privacy Policy</a> &nbsp;·&nbsp;
+          <a href="#">Terms of Service</a> &nbsp;·&nbsp;
+          <a href="#">Accessibility</a>
+        </p>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Back to top button -->
+  <button id="back-to-top" aria-label="Back to top">
+    <i class="fa-solid fa-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- Main JavaScript -->
+  <script src="js/main.js"></script>
+</body>
+</html>
